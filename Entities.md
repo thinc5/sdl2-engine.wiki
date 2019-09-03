@@ -1,4 +1,4 @@
-##Entity design notes
+## Entity design notes
 Despite the numerous warnings I read online about the entity component system I decided to attempt to structure my game that way.
 As such, everything visible except the cursor and the background are "entities" and those entities are only visible if they implement the Render component.
 To put this in simple terms; each entity has a static array of function pointers called components.
